@@ -1,0 +1,4 @@
+interface:
+  display_name: "Three.js IK"
+  short_description: "Build and debug IK chains in Three.js"
+  default_prompt: "Use $threejs-inverse-kinematics to build or debug an IK rig for a Three.js simulation."
